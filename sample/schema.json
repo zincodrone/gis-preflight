@@ -1,0 +1,8 @@
+{
+  "fields": {
+    "PARCEL_ID":  {"type": "varchar(10)", "nullable": false, "unique": true},
+    "OWNER":      {"type": "nvarchar(40)"},
+    "ACRES":      {"type": "decimal(6,2)"},
+    "YEAR_BUILT": {"type": "smallint"}
+  }
+}
